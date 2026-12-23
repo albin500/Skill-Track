@@ -11,19 +11,15 @@
     justify-content: space-between;
     background-color: 	#FFFFFF;
     width: 100%;
-    margin-top: 0px;
-    
+    margin-top: 0px; 
     
 }
-
 .right-container{
     display: flex;
     align-items: center;
     gap: 20px;
     padding: 10px;
 }
-
-
 #profile{
     width:40px;
     height:40px;
@@ -36,13 +32,6 @@
     font-size:15px;
     font-weight:bold;
 }
-
-
-
-
-
-
-
 #btn{
     height: 30px;
     width: 120px;
@@ -51,4 +40,67 @@
     border: #34D399;
     background-color: 	#0B946A;
   
+}
+.text-style{
+    padding-left: 110px;
+}
+.main-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 20px;
+
+}
+.container-left{
+height: 490px;
+width: 250px;
+background-color: #ffffff;
+border-radius: 20px;
+border:1px solid rgba(50, 50, 50, 0.135);
+
+}
+.container-right{
+height: 600px;
+width: 800px;
+background-color: 	#F8FBF8;
+padding-top: 10px;
+}
+.container-div{
+    display:flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 50px;
+}
+.container-one{
+    width: 450px;
+    height: 100px;
+    gap: 20px;
+     border-radius: 20px;
+    background-color: #ffffff;
+    border:1px solid rgba(50, 50, 50, 0.135);
+}
+.container-two{
+    width: 450px;
+    height: 100px;
+    gap: 20px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    border:1px solid rgba(50, 50, 50, 0.135);
+}
+.container-three{
+    width: 450px;
+    height: 100px;
+    gap: 20px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    border:1px solid rgba(50, 50, 50, 0.135);
+}
+.container-bottom{
+    background: #FFFFFF;
+    height: 350px;
+    width: auto;
+    margin-top: 20px;
+    border:1px solid rgba(50, 50, 50, 0.135);
+    border-radius: 20px;
 }
